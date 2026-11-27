@@ -1,0 +1,69 @@
+/* HOAN_THIEN: viết CSS cho bài làm tại đây (hoặc tách thành nhiều tệp CSS nhỏ). */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #1f2937;
+}
+header{
+  background-color: #c21818;
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+  padding-left: 50px;
+}
+.container{
+  display: flex;
+  flex-direction: column;
+align-items: center;
+  background-color: #F5f6f8;
+  height: 705px;
+}
+main{
+  width:1300px;
+  height: 40px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.btn{
+  background-color: #c21818;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  width: 120px;
+  height: 30px;
+}
+.table-header{
+    text-align: left;
+}
+.table{
+  border: 1px solid #ccc;
+  width: 1300px;
+}
+
+th{
+  border: 1px solid #ccc;
+  width: 100px;
+}
+td {
+  border: 1px solid #ccc;
+  width: 100px;
+}
+.status {
+  padding: 1px;
+}
+
+.status.active {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status.inactive {
+  background-color: #e5e7eb;
+  color: #4b5563;
+}
+
+.stock.out-of-stock {
+  color: red;
+}
