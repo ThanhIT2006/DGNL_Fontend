@@ -3,55 +3,88 @@ body {
   margin: 0;
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   color: #1f2937;
+  background-color: #f5f6f8;
 }
-header{
+
+header {
   background-color: #c21818;
   padding: 10px;
   color: white;
   font-weight: bold;
   padding-left: 50px;
 }
-.container{
+
+.container {
   display: flex;
   flex-direction: column;
-align-items: center;
-  background-color: #F5f6f8;
-  height: 705px;
-}
-main{
-  width:1300px;
-  height: 40px;
-  padding-top: 20px;
-  display: flex;
-  justify-content: space-between;
   align-items: center;
-}
-.btn{
-  background-color: #c21818;
-  color: white;
-  border: none;
-  border-radius: 5px;
-  width: 120px;
-  height: 30px;
-}
-.table-header{
-    text-align: left;
-}
-.table{
-  border: 1px solid #ccc;
-  width: 1300px;
+  min-height: calc(100vh - 42px);
+  padding: 24px;
+  box-sizing: border-box;
 }
 
-th{
-  border: 1px solid #ccc;
-  width: 100px;
+.page-heading,
+.filters,
+.results,
+.pagination {
+  width: min(100%, 1300px);
 }
-td {
-  border: 1px solid #ccc;
-  width: 100px;
+
+.page-heading h1 {
+  margin: 0 0 20px;
 }
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.filters label {
+  display: grid;
+  gap: 6px;
+  min-width: 190px;
+  font-weight: 600;
+}
+
+.filters input,
+.filters select {
+  min-height: 38px;
+  padding: 7px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  background: white;
+  font: inherit;
+}
+
+.results {
+  min-height: 160px;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  background: white;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  text-align: left;
+}
+
+.table-header {
+  background: #f1f5f9;
+}
+
 .status {
-  padding: 1px;
+  font-weight: 600;
 }
 
 .status.active {
@@ -66,4 +99,49 @@ td {
 
 .stock.out-of-stock {
   color: red;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.pagination button,
+.error-message button {
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 5px;
+  color: white;
+  background: #c21818;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.error-message {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #991b1b;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding-left: 16px;
+  }
+
+  .container {
+    padding: 16px;
+  }
+
+  .filters,
+  .filters label {
+    width: 100%;
+  }
 }
